@@ -5,6 +5,7 @@
 | 上下文 | 动作 |
 |--------|------|
 | 正在执行或改进某个 SKILL | 将经验写入该 SKILL 的 SKILL.md（改进流程/脚本/检查清单） |
+| 用户要求搜索/回忆记忆内容 | 读取 `memory/MEMORY.md` 索引，定位相关 `.md` 文件并读取内容返回 |
 | 其他场景 | 按 MEMORY.md 规范写入项目 memory 系统 |
 
 **MEMORY.md 路径**：项目根目录 `memory/MEMORY.md`（索引文件），具体记忆写入 `memory/` 下的独立 `.md` 文件。
